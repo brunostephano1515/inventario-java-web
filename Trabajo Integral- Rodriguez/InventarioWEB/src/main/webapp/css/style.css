@@ -1,0 +1,132 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+	min-height: 100vh;
+	background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #6dd5ed 100%);
+	background-attachment: fixed;
+	color: #222;
+}
+
+.contenedor {
+	max-width: 900px;
+	margin: 40px auto;
+	background: rgba(255, 255, 255, 0.96);
+	border-radius: 14px;
+	padding: 32px 40px 40px 40px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+	margin-top: 0;
+	color: #1e3c72;
+	border-bottom: 3px solid #6dd5ed;
+	padding-bottom: 12px;
+	font-size: 28px;
+}
+
+h2 {
+	color: #2a5298;
+	font-size: 18px;
+	margin-top: 28px;
+}
+
+label {
+	font-weight: 600;
+	color: #1e3c72;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+	padding: 8px 10px;
+	border: 1px solid #c3d0e0;
+	border-radius: 6px;
+	font-size: 14px;
+	margin: 4px 0 12px 0;
+	width: 220px;
+	background-color: #fff;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+select:focus {
+	outline: none;
+	border-color: #2a5298;
+	box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.15);
+}
+
+button,
+input[type="submit"] {
+	background: linear-gradient(135deg, #2a5298, #1e3c72);
+	color: #fff;
+	border: none;
+	padding: 10px 22px;
+	border-radius: 6px;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 6px 14px rgba(30, 60, 114, 0.4);
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 12px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+thead {
+	background: linear-gradient(135deg, #1e3c72, #2a5298);
+	color: #fff;
+}
+
+th, td {
+	padding: 10px 14px;
+	text-align: left;
+}
+
+tbody tr {
+	background-color: #fff;
+	border-bottom: 1px solid #eef2f7;
+}
+
+tbody tr:nth-child(even) {
+	background-color: #f4f8fc;
+}
+
+tbody tr:hover {
+	background-color: #e4f0fb;
+}
+
+a {
+	color: #2a5298;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+.mensaje-ok {
+	background-color: #e6f7ec;
+	color: #1c7c3f;
+	border: 1px solid #b7e4c7;
+	padding: 10px 16px;
+	border-radius: 6px;
+	font-weight: 600;
+	display: inline-block;
+}
